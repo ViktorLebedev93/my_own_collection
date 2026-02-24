@@ -1,0 +1,11 @@
+---
+- name: Test file_creator role
+  hosts: localhost
+  connection: local
+  gather_facts: yes
+  
+  roles:
+    - role: file_creator
+      vars:
+        file_path: /tmp/role_test_file.txt
+        file_content: "This file was created by the file_creator role from collection"

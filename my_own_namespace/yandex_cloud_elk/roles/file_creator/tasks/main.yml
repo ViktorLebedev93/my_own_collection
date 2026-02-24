@@ -1,0 +1,15 @@
+---
+# tasks file for file_creator
+- name: Create file using custom module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ file_path }}"
+    content: "{{ file_content }}"
+  register: module_result
+
+- name: Display module result
+  debug:
+    var: module_result
+
+- name: Show status
+  debug:
+    msg: "File operation status: {{ module_result.message }}"

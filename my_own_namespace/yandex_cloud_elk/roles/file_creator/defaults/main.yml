@@ -1,0 +1,4 @@
+---
+# defaults file for file_creator
+file_path: /tmp/default_file.txt
+file_content: "Default content from role"
