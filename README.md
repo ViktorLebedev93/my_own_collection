@@ -162,10 +162,10 @@ drwxrwxr-x 3 viktor viktor 4096 Feb 24 16:58 ..
   gather_facts: yes
 
   roles:
-    - role: file_creator
+    - role: my_own_namespace.yandex_cloud_elk.file_creator
       vars:
-        file_path: /tmp/role_test_file.txt
-        file_content: "This file was created by the file_creator role from collection"
+        file_path: /tmp/role_test.txt
+        file_content: "Created by role from collection"
 
 ```
 
